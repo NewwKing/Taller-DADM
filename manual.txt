@@ -1,0 +1,27 @@
+EXAMEN FINAL - REGISTRO DE PRODUCTOS
+Universidad Nacional Siglo XX | Franz Villca Aro | UNSXX-2025-7712
+
+📌 INSTRUCCIONES PARA EJECUTAR
+
+1. BACKEND (API REST)
+   - Requisitos: Node.js v18+ y npm
+   - Abrir terminal en la carpeta `api/`
+   - Ejecutar:
+        npm install
+        npm start
+   - El servidor correrá en: http://localhost:3000
+
+2. APP FLUTTER
+   - Requisitos: Flutter SDK + Android Studio (o VS Code)
+   - Abrir terminal en la carpeta `app_flutter/`
+   - Ejecutar:
+        flutter pub get
+        flutter run
+   - Para generar APK de entrega:
+        flutter build apk --release
+     → APK en: build/app/outputs/flutter-apk/app-release.apk
+
+3. NOTAS
+   - La app usa colores institucionales UNSXX (rojo, azul, blanco)
+   - Incluye modo claro/oscuro, validaciones, y campos mejorados
+   - No requiere base de datos externa (usa mock local en ProductoProvider)
